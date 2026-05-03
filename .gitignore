@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset Kaggle (descargar localmente con: kaggle datasets download -d davidcariboo/player-scores -p data --unzip)
+data/
+*.csv
+*.zip
+.kaggle/
